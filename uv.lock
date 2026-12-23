@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[manifest]
+members = [
+    "ai-agent-journey",
+    "claude-platform",
+]
+
+[[package]]
+name = "ai-agent-journey"
+version = "0.1.0"
+source = { virtual = "." }
+
+[[package]]
+name = "claude-platform"
+version = "0.1.0"
+source = { virtual = "day3/claude-platform" }
