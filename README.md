@@ -23,6 +23,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | `day3/claude-platform/road_trip.py` | An agent with adaptive thinking, printing block types and thinking tokens |
 | `day3/claude-platform/builtin_tools.py` | Web search and code execution, run by Anthropic with no agent loop |
 | `day3/claude-platform/status_report.py` | A custom skill that formats a daily status report, uploaded once and reused by ID |
+| `day4/weather_server.py` | My own MCP server: a live weather tool that Claude Code can call |
 
 ## What I learned
 
