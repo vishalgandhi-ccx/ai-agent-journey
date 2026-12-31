@@ -8,7 +8,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 |---|---|---|
 | 1-2 | Python fundamentals | Kaggle Python (Dec 22, 2026) |
 | 3 | First Claude API calls, model choice and effort | Claude Platform 101 (in progress) |
-| 4 | Agent loop, tool use with two tools, SDK tool runner | Claude Platform 101 (in progress) |
+| 4 | Agent loop, tool use with two tools, SDK tool runner, adaptive thinking | Claude Platform 101 (in progress) |
 
 ## What's in here
 
@@ -20,7 +20,16 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | `day3/claude-platform/agent_loop_trace.py` | An agent loop written by hand, printing every request and response |
 | `day3/claude-platform/two_tools.py` | An agent that chooses between two tools |
 | `day3/claude-platform/two_tools_runner.py` | The same agent using the SDK tool runner |
+| `day3/claude-platform/road_trip.py` | An agent with adaptive thinking, printing block types and thinking tokens |
+
+## What I learned
+
+- A system prompt can cut output tokens sharply. One instruction took a reply from 49 tokens to 3.
+- An agent is a loop: send messages, check the stop reason, run any tool requested, append the result, repeat.
+- Claude fills in tool inputs from the meaning of the question. Asked about "the capital of Texas", it called the weather tool with "Austin".
+- Thinking is adaptive. The same program used 0 thinking tokens on a simple question and over 3,000 on one with several constraints.
+- Thinking does not guarantee a correct answer. Outputs still need checking.
 
 ## Next
 
-Thinking, built-in tools, MCP servers, multi-agent design.
+Built-in tools, skills, MCP servers, context management, managed agents.
