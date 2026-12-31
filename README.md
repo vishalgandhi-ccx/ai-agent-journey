@@ -21,6 +21,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | `day3/claude-platform/two_tools.py` | An agent that chooses between two tools |
 | `day3/claude-platform/two_tools_runner.py` | The same agent using the SDK tool runner |
 | `day3/claude-platform/road_trip.py` | An agent with adaptive thinking, printing block types and thinking tokens |
+| `day3/claude-platform/builtin_tools.py` | Web search and code execution, run by Anthropic with no agent loop |
 
 ## What I learned
 
