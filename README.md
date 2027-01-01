@@ -27,6 +27,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | `day4/weather_server.py` | My own MCP server: a live weather tool that Claude Code can call |
 | `day4/managed_agent.py` | A managed agent: Anthropic runs the loop in a sandbox, my code only streams events |
 | `day4/weather_stub.py` | A stub I wrote, filled in by Claude Code, then reviewed from the diff |
+| 5 | Managed agents, building with Claude Code | [Claude Platform 101](https://academy.claude.com/verify/bf4c35d85d80290863e1e5413168d5ba) (Jan 1, 2027) |
 
 ## What I learned
 
