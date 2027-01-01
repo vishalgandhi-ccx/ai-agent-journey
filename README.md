@@ -24,6 +24,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | `day3/claude-platform/builtin_tools.py` | Web search and code execution, run by Anthropic with no agent loop |
 | `day3/claude-platform/status_report.py` | A custom skill that formats a daily status report, uploaded once and reused by ID |
 | `day4/weather_server.py` | My own MCP server: a live weather tool that Claude Code can call |
+| `day4/managed_agent.py` | A managed agent: Anthropic runs the loop in a sandbox, my code only streams events |
 
 ## What I learned
 
@@ -32,6 +33,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 - Claude fills in tool inputs from the meaning of the question. Asked about "the capital of Texas", it called the weather tool with "Austin".
 - Thinking is adaptive. The same program used 0 thinking tokens on a simple question and over 3,000 on one with several constraints.
 - Thinking does not guarantee a correct answer. Outputs still need checking.
+- With managed agents there is no loop in my code. I create an agent, an environment and a session, open the event stream first, then send a message and read what comes back.
 
 ## Next
 
