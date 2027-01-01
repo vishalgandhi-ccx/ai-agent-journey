@@ -7,8 +7,9 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | Days | Topic | Certificate |
 |---|---|---|
 | 1-2 | Python fundamentals | Kaggle Python (Dec 22, 2026) |
-| 3 | First Claude API calls, model choice and effort | Claude Platform 101 (in progress) |
-| 4 | Agent loop, tool use with two tools, SDK tool runner, adaptive thinking | Claude Platform 101 (in progress) |
+| 3 | First Claude API calls, model choice and effort | Claude Platform 101 |
+| 4 | Agent loop, tool use, tool runner, thinking, built-in tools, skills, my own MCP server | Claude Platform 101 |
+| 5 | Managed agents, building with Claude Code | Claude Platform 101 (all 13 lessons done, quiz next) |
 
 ## What's in here
 
@@ -25,6 +26,7 @@ My path from Java backend engineer to AI engineer, one commit per day.
 | `day3/claude-platform/status_report.py` | A custom skill that formats a daily status report, uploaded once and reused by ID |
 | `day4/weather_server.py` | My own MCP server: a live weather tool that Claude Code can call |
 | `day4/managed_agent.py` | A managed agent: Anthropic runs the loop in a sandbox, my code only streams events |
+| `day4/weather_stub.py` | A stub I wrote, filled in by Claude Code, then reviewed from the diff |
 
 ## What I learned
 
@@ -33,8 +35,11 @@ My path from Java backend engineer to AI engineer, one commit per day.
 - Claude fills in tool inputs from the meaning of the question. Asked about "the capital of Texas", it called the weather tool with "Austin".
 - Thinking is adaptive. The same program used 0 thinking tokens on a simple question and over 3,000 on one with several constraints.
 - Thinking does not guarantee a correct answer. Outputs still need checking.
+- A tool's result decides how honest the answer can be. When my weather tool returned no sky conditions, Claude said it couldn't tell. After I added them, it answered fully.
+- Tools are for my own systems, skills are for my procedures, and MCP is for other companies' services.
 - With managed agents there is no loop in my code. I create an agent, an environment and a session, open the event stream first, then send a message and read what comes back.
+- Delegating code to Claude Code only works if I can review the diff. It picked a larger model than the task needed because my prompt didn't name one.
 
 ## Next
 
-Built-in tools, skills, MCP servers, context management, managed agents.
+Claude Platform 101 quiz, then Hugging Face Agents Course and Introduction to MCP.
